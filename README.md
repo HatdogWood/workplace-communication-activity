@@ -7,7 +7,6 @@ BEGIN
     FUNCTION MorningSyncMeeting()
         
         PRINT "Team Lead: Good morning team, let's review current system status."
-
         PRINT "SysAdmin: ALERT! The email server is NDOW since 2:00 AM."
         PRINT "Developer A: Understood. Let me GPNI the infra team for support."
 
@@ -25,6 +24,8 @@ BEGIN
 
         PRINT "Team Lead: Excellent updates. Continue monitoring and GNPI me for urgent issues."
     END FUNCTION
+       RINT "Security Analyst: Also, I found traces of a RKOABODC in the old admin panel."
+        PRINT "Developer B: That panel is a CYELGA module. We should plan to retire it soon."
 
     CALL MorningSyncMeeting()
 END
